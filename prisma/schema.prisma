@@ -1,0 +1,109 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(uuid())
+  nama          String
+  email         String   @unique
+  password_hash String
+  role          String   @default("PEMBELI") // PEMBELI, ADMIN_POKTAN, SUPER_ADMIN
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // If user is ADMIN_POKTAN, they belong to a Poktan
+  poktanId      String?
+  poktan        Poktan?  @relation(fields: [poktanId], references: [id])
+
+  // A user can have many orders
+  orders        Order[]
+}
+
+model Poktan {
+  id              String   @id @default(uuid())
+  nama_poktan     String
+  ketua           String
+  lokasi          String
+  komoditas_utama String
+  status          Boolean  @default(true) // true = Aktif, false = Nonaktif
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // Relationships
+  users           User[]     // Admins of this Poktan
+  products        Product[]  // Products supplied by this Poktan
+  news            News[]     // News published by this Poktan
+}
+
+model Product {
+  id            String        @id @default(uuid())
+  poktanId      String
+  nama          String
+  kategori      String
+  harga         Float
+  stok          Int
+  satuan        String        // e.g., kg, ikat, pcs
+  metode_tanam  String        // e.g., Organik, Semi-Organik, Non-Organik
+  tanggal_panen DateTime
+  foto_url      String?
+  status        String        @default("PENDING") // PENDING, APPROVED, REJECTED
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  // Relationships
+  poktan        Poktan        @relation(fields: [poktanId], references: [id])
+  orderItems    OrderItem[]
+}
+
+model Order {
+  id                String      @id @default(uuid())
+  userId            String
+  total_harga       Float
+  status            String    @default("PENDING") // PENDING, DIBAYAR, DIPROSES, SELESAI, DIBATALKAN
+  metode_pembayaran String
+  alamat_pengiriman String
+  bukti_bayar_url   String?
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+
+  // Relationships
+  user              User        @relation(fields: [userId], references: [id])
+  items             OrderItem[]
+}
+
+model OrderItem {
+  id            String   @id @default(uuid())
+  orderId       String
+  productId     String
+  kuantitas     Int
+  harga_saat_beli Float  // Snapshot of price at the time of purchase for financial reports
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relationships
+  order         Order    @relation(fields: [orderId], references: [id])
+  product       Product  @relation(fields: [productId], references: [id])
+}
+
+model News {
+  id          String     @id @default(uuid())
+  poktanId    String?    // Optional, if it's a global Gapoktan news, it might be null
+  judul       String
+  konten      String
+  kategori    String
+  foto_url    String?
+  status      String     @default("PENDING") // PENDING, PUBLISHED
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  // Relationships
+  poktan      Poktan?    @relation(fields: [poktanId], references: [id])
+}
