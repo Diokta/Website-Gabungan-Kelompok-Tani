@@ -524,3 +524,114 @@ https://react.dev/link/hydration-mismatch
                         ...
               ...
             ...
+
+ GET /admin/poktan 200 in 3.8s (next.js: 3.2s, application-code: 584ms)
+ GET /admin/poktan/produk 200 in 972ms (next.js: 810ms, application-code: 161ms)
+ GET /admin/super 200 in 1004ms (next.js: 821ms, application-code: 183ms)
+ GET /admin/super/pesanan 200 in 1015ms (next.js: 862ms, application-code: 153ms)
+ GET /admin/super/keuangan 200 in 851ms (next.js: 638ms, application-code: 213ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="keuangan/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/admin/sup..." tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                      <SegmentViewNode type="page" pagePath="src/admin/...">
+                        <SegmentTrieNode>
+                        <SuperKeuanganPage>
+                          <div className="space-y-6">
+                            <div>
+                            <div className="bg-white r...">
+                              <div>
+                                <label>
+                                <input
+                                  type="date"
+                                  className="border border-border-color rounded-md px-3 py-1.5 text-sm outline-none fo..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                              <div>
+                              <div>
+                                <input
+                                  type="date"
+                                  className="border border-border-color rounded-md px-3 py-1.5 text-sm outline-none fo..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                              ...
+                            ...
+                      ...
+                    ...
+          ...
+
+✓ Compiled in 5s
+✓ Compiled in 648ms
+✓ Compiled in 387ms
+ GET /admin/poktan 200 in 322ms (next.js: 81ms, application-code: 241ms)
+ GET /admin/poktan/produk 200 in 117ms (next.js: 21ms, application-code: 96ms)
+ GET /admin/super 200 in 122ms (next.js: 20ms, application-code: 102ms)
+ GET /admin/super/pesanan 200 in 138ms (next.js: 20ms, application-code: 118ms)
+ GET /admin/super/keuangan 200 in 114ms (next.js: 22ms, application-code: 91ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="keuangan/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/admin/sup..." tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                      <SegmentViewNode type="page" pagePath="src/admin/...">
+                        <SegmentTrieNode>
+                        <SuperKeuanganPage>
+                          <div className="space-y-6">
+                            <div>
+                            <div className="bg-white r...">
+                              <div>
+                                <label>
+                                <input
+                                  type="date"
+                                  className="border border-border-color rounded-md px-3 py-1.5 text-sm outline-none fo..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                              <div>
+                              <div>
+                                <input
+                                  type="date"
+                                  className="border border-border-color rounded-md px-3 py-1.5 text-sm outline-none fo..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                              ...
+                            ...
+                      ...
+                    ...
+          ...
+
+✓ Compiled in 102ms
