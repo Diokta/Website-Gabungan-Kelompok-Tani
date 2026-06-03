@@ -1,0 +1,526 @@
+
+> gapoktan-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.7 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 552ms
+
+○ Compiling / ...
+ GET / 200 in 5.7s (next.js: 4.8s, application-code: 947ms)
+ GET /tentang 200 in 645ms (next.js: 495ms, application-code: 151ms)
+ GET /toko 200 in 681ms (next.js: 470ms, application-code: 211ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+      <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+        <LoadingBoundary name="toko/" loading={null}>
+          <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+            <RedirectBoundary>
+              <RedirectErrorBoundary router={{...}}>
+                <InnerLayoutRouter url="/toko" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+                  <SegmentViewNode type="page" pagePath="src/toko/p...">
+                    <SegmentTrieNode>
+                    <TokoTani>
+                      <div className="flex flex-...">
+                        <section>
+                        <div className="container ...">
+                          ...
+                            <div className="space-y-4">
+                              <div>
+                                <h3>
+                                <ul className="space-y-2">
+                                  <li>
+                                    <label className="flex items...">
+                                      <input
+                                        type="radio"
+                                        name="category"
+                                        className="accent-primary"
+                                        defaultChecked={true}
+-                                       style={{caret-color:"transparent"}}
+                                      >
+                                      ...
+                                  <li>
+                                    <label className="flex items...">
+                                      <input
+                                        type="radio"
+                                        name="category"
+                                        className="accent-primary"
+                                        defaultChecked={false}
+-                                       style={{caret-color:"transparent"}}
+                                      >
+                                      ...
+                                  <li>
+                                    <label className="flex items...">
+                                      <input
+                                        type="radio"
+                                        name="category"
+                                        className="accent-primary"
+                                        defaultChecked={false}
+-                                       style={{caret-color:"transparent"}}
+                                      >
+                                      ...
+                                  <li>
+                                    <label className="flex items...">
+                                      <input
+                                        type="radio"
+                                        name="category"
+                                        className="accent-primary"
+                                        defaultChecked={false}
+-                                       style={{caret-color:"transparent"}}
+                                      >
+                                      ...
+                                  <li>
+                                    <label className="flex items...">
+                                      <input
+                                        type="radio"
+                                        name="category"
+                                        className="accent-primary"
+                                        defaultChecked={false}
+-                                       style={{caret-color:"transparent"}}
+                                      >
+                                      ...
+                                  <li>
+                                    <label className="flex items...">
+                                      <input
+                                        type="radio"
+                                        name="category"
+                                        className="accent-primary"
+                                        defaultChecked={false}
+-                                       style={{caret-color:"transparent"}}
+                                      >
+                                      ...
+                              <div className="pt-4 borde...">
+                                <h3>
+                                <div className="flex items...">
+                                  <input
+                                    type="number"
+                                    placeholder="Min"
+                                    className="w-full p-2 border border-border-light rounded-md text-sm focus:outline-..."
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                  <span>
+                                  <input
+                                    type="number"
+                                    placeholder="Max"
+                                    className="w-full p-2 border border-border-light rounded-md text-sm focus:outline-..."
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                          <div className="flex-grow">
+                            <div className="bg-white p...">
+                              <div className="relative f...">
+                                <input
+                                  type="text"
+                                  placeholder="Cari beras, sayur, buah..."
+                                  className="w-full pl-10 pr-4 py-2 border border-border-light rounded-lg focus:outlin..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                              ...
+                            ...
+                  ...
+                ...
+      ...
+
+ GET /kontak 200 in 646ms (next.js: 511ms, application-code: 134ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="kontak/" loading={null}>
+        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/kontak" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="src/kontak...">
+                  <SegmentTrieNode>
+                  <Kontak>
+                    <div className="flex flex-...">
+                      <section>
+                      <div className="container ...">
+                        <div>
+                        <div>
+                          <div className="bg-white p...">
+                            <h3>
+                            <form className="space-y-6">
+                              <div className="grid grid-...">
+                                <div>
+                                  <label>
+                                  <input
+                                    type="text"
+                                    id="name"
+                                    className="w-full p-3 border border-border-light rounded-lg focus:outline-none foc..."
+                                    placeholder="Masukkan nama Anda"
+                                    required={true}
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                <div>
+                                  <label>
+                                  <input
+                                    type="tel"
+                                    id="phone"
+                                    className="w-full p-3 border border-border-light rounded-lg focus:outline-none foc..."
+                                    placeholder="Contoh: 0812..."
+                                    required={true}
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                              <div>
+                              <div>
+                                <label>
+                                <textarea
+                                  id="message"
+                                  rows={5}
+                                  className="w-full p-3 border border-border-light rounded-lg focus:outline-none focus..."
+                                  placeholder="Tuliskan pesan Anda di sini..."
+                                  required={true}
+-                                 style={{caret-color:"transparent"}}
+                                >
+                              ...
+                      ...
+                ...
+              ...
+
+✓ Compiled in 27ms
+✓ Compiled in 24ms
+ GET /toko/1 200 in 1777ms (next.js: 1405ms, application-code: 371ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <LoadingBoundary name="1/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/toko/1" tree={[...]} params={{id:"1"}} cacheNode={{rsc:{...}, ...}} ...>
+              <SegmentViewNode type="page" pagePath="src/toko/[...">
+                <SegmentTrieNode>
+                <ProductDetail>
+                  <div className="flex flex-...">
+                    <div className="container ...">
+                      <div>
+                      <div className="bg-white r...">
+                        <div className="grid grid-...">
+                          <div>
+                          <div className="p-8 lg:p-1...">
+                            <div>
+                            <h1>
+                            <div>
+                            <div>
+                            <div>
+                            <div className="flex flex-...">
+                              <div className="flex borde...">
+                                <button>
+                                <input
+                                  type="number"
+                                  defaultValue="1"
+                                  className="w-16 text-center border-x border-border-light focus:outline-none"
+                                  min="1"
+                                  max="500"
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                              ...
+              ...
+            ...
+
+ GET /keranjang 200 in 673ms (next.js: 521ms, application-code: 152ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/keranjang" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="src/keranj...">
+              <SegmentTrieNode>
+              <Keranjang>
+                <div className="flex flex-...">
+                  <div className="container ...">
+                    <h1>
+                    <div className="flex flex-...">
+                      <div className="flex-grow">
+                        <div className="bg-white r...">
+                          <div>
+                          <div className="grid grid-...">
+                            <div>
+                            <div>
+                            <div className="flex justi...">
+                              <div className="flex borde...">
+                                <button>
+                                <input
+                                  type="number"
+                                  defaultValue="2"
+                                  className="w-12 text-center text-sm border-x border-border-light focus:outline-none"
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                            ...
+                          <div className="grid grid-...">
+                            <div>
+                            <div>
+                            <div className="flex justi...">
+                              <div className="flex borde...">
+                                <button>
+                                <input
+                                  type="number"
+                                  defaultValue="3"
+                                  className="w-12 text-center text-sm border-x border-border-light focus:outline-none"
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                            ...
+                        ...
+                      ...
+            ...
+          ...
+
+ GET /checkout 200 in 597ms (next.js: 444ms, application-code: 152ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <LoadingBoundary name="checkout/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/checkout" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="src/checko...">
+                <SegmentTrieNode>
+                <Checkout>
+                  <div className="flex flex-...">
+                    <div className="container ...">
+                      <h1>
+                      <div className="flex flex-...">
+                        <div className="flex-grow ...">
+                          <div className="bg-white p...">
+                            <h2>
+                            <form className="space-y-4">
+                              <div className="grid grid-...">
+                                <div>
+                                  <label>
+                                  <input
+                                    type="text"
+                                    className="w-full p-2 border border-border-light rounded-md focus:outline-none foc..."
+                                    placeholder="Budi Santoso"
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                <div>
+                                  <label>
+                                  <input
+                                    type="tel"
+                                    className="w-full p-2 border border-border-light rounded-md focus:outline-none foc..."
+                                    placeholder="081234567890"
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                              <div>
+                                <label>
+                                <textarea
+                                  rows={3}
+                                  className="w-full p-2 border border-border-light rounded-md focus:outline-none focus..."
+                                  placeholder="Jl. Merdeka No. 10, RT 01/RW 02, Desa..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                              <div className="grid grid-...">
+                                <div>
+                                <div>
+                                  <label>
+                                  <input
+                                    type="text"
+                                    className="w-full p-2 border border-border-light rounded-md focus:outline-none foc..."
+                                    placeholder="12345"
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                          <div className="bg-white p...">
+                            <h2>
+                            <div className="space-y-3">
+                              <label className="flex items...">
+                                <div className="flex items...">
+                                  <input
+                                    type="radio"
+                                    name="shipping"
+                                    className="accent-primary"
+                                    defaultChecked={true}
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                  ...
+                                ...
+                              <label className="flex items...">
+                                <div className="flex items...">
+                                  <input
+                                    type="radio"
+                                    name="shipping"
+                                    className="accent-primary"
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                  ...
+                                ...
+                          <div className="bg-white p...">
+                            <h2>
+                            <div className="space-y-3">
+                              <label className="flex items...">
+                                <input
+                                  type="radio"
+                                  name="payment"
+                                  className="accent-primary"
+                                  defaultChecked={true}
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                              <label className="flex items...">
+                                <input
+                                  type="radio"
+                                  name="payment"
+                                  className="accent-primary"
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                              <label className="flex items...">
+                                <input
+                                  type="radio"
+                                  name="payment"
+                                  className="accent-primary"
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                        ...
+              ...
+            ...
+
+ GET /dashboard 200 in 635ms (next.js: 482ms, application-code: 153ms)
+ GET /berita 200 in 635ms (next.js: 455ms, application-code: 180ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+      <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+        <LoadingBoundary name="berita/" loading={null}>
+          <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+            <RedirectBoundary>
+              <RedirectErrorBoundary router={{...}}>
+                <InnerLayoutRouter url="/berita" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                  <SegmentViewNode type="page" pagePath="src/berita...">
+                    <SegmentTrieNode>
+                    <Berita>
+                      <div className="flex flex-...">
+                        <section>
+                        <div className="container ...">
+                          <div>
+                          <aside className="w-full lg:...">
+                            <div className="bg-white p...">
+                              <h3>
+                              <div className="flex">
+                                <input
+                                  type="text"
+                                  placeholder="Kata kunci..."
+                                  className="w-full p-3 border border-border-light rounded-l-lg focus:outline-none foc..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                            ...
+                  ...
+                ...
+      ...
+
+ GET /laporan 200 in 679ms (next.js: 477ms, application-code: 202ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <LoadingBoundary name="laporan/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/laporan" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="src/lapora...">
+                <SegmentTrieNode>
+                <Laporan>
+                  <div className="flex flex-...">
+                    <section>
+                    <div className="container ...">
+                      <div>
+                      <div className="flex flex-...">
+                        <div className="flex-grow ...">
+                          <div>
+                          <div className="bg-white r...">
+                            <div className="p-6 border...">
+                              <h2>
+                              <div className="flex gap-2">
+                                <input
+                                  type="month"
+                                  className="border border-border-light rounded-md p-1.5 text-sm focus:outline-none fo..."
+                                  defaultValue="2024-05"
+-                                 style={{caret-color:"transparent"}}
+                                >
+                            ...
+                        ...
+              ...
+            ...
